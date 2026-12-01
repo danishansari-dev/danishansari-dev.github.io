@@ -3,30 +3,81 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Danish Ansari - AI/ML Engineer Portfolio</title>
+  <title>Mohammad Danish Ansari — AI / ML Engineer &amp; Data Scientist</title>
+  <meta name="description" content="Portfolio of Mohammad Danish Ansari — AI / Machine Learning Engineer, Data Scientist, and B.Tech DS &amp; AI student at IIIT Dharwad. Featuring ML diagnostics, Groq LLM developer analytics, RAG vector search, and full-stack software engineering.">
+  <meta name="author" content="Mohammad Danish Ansari">
+  <meta name="theme-color" content="#ffffff" id="themeColorMeta">
+  <link rel="canonical" href="https://danishansari-dev.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%237c3aed'/%3E%3Cstop offset='100%25' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3ED%3C/text%3E%3C/svg%3E">
+
+  <!-- Apply saved or system color scheme before first paint to prevent theme flicker -->
+  <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('themeColorMeta');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b1120' : '#ffffff');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Open Graph metadata for social and search previews -->
+  <meta property="og:title" content="Mohammad Danish Ansari — AI / ML Engineer &amp; Data Scientist">
+  <meta property="og:description" content="B.Tech in Data Science &amp; AI at IIIT Dharwad. Building end-to-end ML models, RAG &amp; LLM systems, and production web applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://danishansari-dev.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mohammad Danish Ansari — AI / ML Engineer &amp; Data Scientist">
+  <meta name="twitter:description" content="AI / Machine Learning Engineer &amp; Data Scientist building ML diagnostics, LLM tools, and RAG systems.">
+
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'; this.onload=null;">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'; this.onload=null;">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </noscript>
+
+  <!-- Structured Person schema to aid Search Console indexing -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohammad Danish Ansari",
+    "jobTitle": "AI / Machine Learning Engineer & Data Scientist",
+    "url": "https://danishansari-dev.github.io/",
+    "email": "mailto:danishansari.dev@gmail.com",
+    "telephone": "+91-7300969491",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Noida",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Indian Institute of Information Technology, Dharwad"
+    },
+    "sameAs": [
+      "https://github.com/danishansari-dev",
+      "https://linkedin.com/in/danishansari-dev",
+      "https://leetcode.com/u/danishansari-dev/"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <!-- Loading Animation -->
-  <div id="loading" class="loading-screen">
-    <div class="loader">
-      <div class="loader-ring"></div>
-      <div class="loader-text">Danish Ansari</div>
-    </div>
-  </div>
-
   <!-- Navigation -->
   <nav class="navbar">
     <div class="nav-container">
-      <div class="logo">
+      <a href="#home" class="logo" aria-label="Mohammad Danish Ansari Home">
         <span class="logo-bracket">&lt;</span>danish<span class="logo-accent">AI</span><span class="logo-bracket">/&gt;</span>
-      </div>
-      <div class="nav-toggle" id="navToggle">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
+      </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -35,31 +86,52 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+      <div class="nav-controls">
+        <div class="theme-switch" role="group" aria-label="Color theme">
+          <button type="button" class="theme-btn" data-theme-option="light" aria-pressed="true" aria-label="Switch to light mode" title="Light mode">
+            <i class="fas fa-sun" aria-hidden="true"></i>
+            <span class="theme-btn-label">Light</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" aria-label="Switch to dark mode" title="Dark mode">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+            <span class="theme-btn-label">Dark</span>
+          </button>
+        </div>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </nav>
 
   <!-- Hero Section -->
   <section id="home" class="hero">
     <div class="stars"></div>
-    <div class="hero-content" data-reveal="fade-up">
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <i class="fas fa-graduation-cap"></i>
+        <span>IIIT Dharwad · B.Tech Data Science &amp; AI (2022–2026)</span>
+      </p>
       <h1 class="hero-title">
-        <span class="gradient-text">Hey, I'm Danish</span>
+        <span class="gradient-text">Mohammad Danish Ansari</span>
       </h1>
       <h2 class="hero-subtitle">
-        <span class="typewriter" id="typewriter"></span>
+        <span class="typewriter" id="typewriter">AI / Machine Learning Engineer</span>
         <span class="cursor">|</span>
       </h2>
       <p class="hero-description">
-        I design machine learning workflows, build data-driven applications, and turn AI ideas into production-ready systems. Based in Noida, I focus on Python, model development, automation, and practical deployment.
+        AI / Machine Learning Engineer and Data Scientist based in Noida, UP, India. I build end-to-end ML diagnostic engines, hybrid RAG &amp; LLM systems, and fast full-stack applications that perform in production.
       </p>
-      <div class="hero-actions" data-reveal="fade-up" data-reveal-delay="100">
+      <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">
-          <span>View My Work</span>
+          <span>View Projects</span>
           <i class="fas fa-arrow-right"></i>
         </a>
-        <a href="https://danishansari.dev" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
-          <span>Visit Portfolio</span>
-          <i class="fas fa-up-right-from-square"></i>
+        <a href="mailto:danishansari.dev@gmail.com" class="btn btn-outline">
+          <span>Email Me</span>
+          <i class="fas fa-envelope"></i>
         </a>
       </div>
     </div>
@@ -73,26 +145,26 @@
       <div class="about-grid">
         <div class="about-content" data-reveal="fade-up">
           <p>
-            I'm an AI/ML Engineer based in Noida who enjoys building intelligent systems that are useful beyond the notebook. My work combines Python, data processing, model experimentation, APIs, and deployment so machine learning can solve real product problems.
+            I'm pursuing a B.Tech in Data Science and Artificial Intelligence at the <strong>Indian Institute of Information Technology, Dharwad</strong> (2022–2026), focusing on Machine Learning, Deep Learning, NLP, Computer Vision, and scalable backend engineering.
           </p>
           <p>
-            I care about the full lifecycle of AI work: understanding the data, choosing the right model, validating results, and shipping reliable tools that people can actually use. I also bring a backend and security mindset to keep systems maintainable and responsible.
+            During my 15-month internship as a <strong>Software Engineer Intern at Scrunch and Create</strong>, I architected a full-stack React, Vite, and Python e-commerce platform serving 200+ SKUs and 500+ orders, automated image optimization pipelines, and accelerated CI/CD deployments by 60%.
           </p>
           <p>
-            When I'm not coding, you'll find me practicing algorithms, exploring open-source AI tools, and sharpening my understanding of modern machine learning systems.
+            Beyond industry work, I ship production AI products and browser tools—including a 41-disease multi-model diagnostic platform, Groq LPU repository analytics, a Manifest V3 Chrome extension powered by OpenAI embeddings and Supabase <code>pgvector</code>, and the <a href="https://danishansari-dev.github.io/universal-video-speed-controller/" class="inline-text-link" target="_blank" rel="noopener noreferrer">Universal Video Speed Controller</a> extension for Chrome &amp; Firefox—and led a 10+ member creative team at OSCode Club, IIIT Dharwad.
           </p>
           <div class="about-stats">
             <div class="stat-item" data-reveal="scale-in">
-              <div class="stat-number">5+</div>
-              <div class="stat-label">Tech Focus</div>
+              <div class="stat-number">15 Mos</div>
+              <div class="stat-label">SWE Intern</div>
             </div>
             <div class="stat-item" data-reveal="scale-in" data-reveal-delay="100">
-              <div class="stat-number">20+</div>
-              <div class="stat-label">Projects Built</div>
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Orders &amp; Students</div>
             </div>
             <div class="stat-item" data-reveal="scale-in" data-reveal-delay="200">
-              <div class="stat-number">AI</div>
-              <div class="stat-label">ML First</div>
+              <div class="stat-number">4</div>
+              <div class="stat-label">Live Products</div>
             </div>
           </div>
         </div>
@@ -104,13 +176,13 @@
           </div>
           <div class="floating-card" style="animation-delay: 0.5s">
             <div class="card-glow"></div>
-            <i class="fas fa-chart-line"></i>
-            <h3>Data Science</h3>
+            <i class="fas fa-robot"></i>
+            <h3>GenAI &amp; RAG</h3>
           </div>
           <div class="floating-card" style="animation-delay: 1s">
             <div class="card-glow"></div>
-            <i class="fas fa-robot"></i>
-            <h3>AI Apps</h3>
+            <i class="fas fa-server"></i>
+            <h3>MLOps &amp; APIs</h3>
           </div>
         </div>
       </div>
@@ -120,249 +192,176 @@
   <!-- Skills Section -->
   <section id="skills" class="skills section">
     <div class="container">
-      <h2 class="section-title" data-reveal="fade-right">Skills & Expertise</h2>
-      
-      <div class="skills-container">
-        <!-- AI/ML foundations make the portfolio credible for model-focused roles. -->
+      <h2 class="section-title" data-reveal="fade-right">Technical Skills</h2>
+
+      <div class="skills-categories-grid">
+        <!-- Core ML and Deep Learning stack -->
         <div class="skill-category" data-reveal="fade-up">
-          <h3 class="category-title">Machine Learning</h3>
-          <div class="skill-bar-group">
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Python for ML</span>
-                <span class="skill-level">92%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 92%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Scikit-learn</span>
-                <span class="skill-level">88%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 88%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Deep Learning Basics</span>
-                <span class="skill-level">82%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 82%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Model Evaluation</span>
-                <span class="skill-level">86%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 86%"></div>
-              </div>
-            </div>
+          <h3 class="category-title">Machine Learning &amp; Deep Learning</h3>
+          <div class="skill-chips">
+            <span class="skill-chip">PyTorch</span>
+            <span class="skill-chip">TensorFlow</span>
+            <span class="skill-chip">scikit-learn</span>
+            <span class="skill-chip">XGBoost</span>
+            <span class="skill-chip">CNNs</span>
+            <span class="skill-chip">Computer Vision</span>
+            <span class="skill-chip">Feature Engineering</span>
+            <span class="skill-chip">Model Optimization &amp; Compression</span>
           </div>
         </div>
 
-        <!-- Data skills show how models are prepared before training. -->
+        <!-- Generative AI and Retrieval stack -->
         <div class="skill-category" data-reveal="fade-up" data-reveal-delay="100">
-          <h3 class="category-title">Data Engineering</h3>
-          <div class="skill-bar-group">
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Pandas / NumPy</span>
-                <span class="skill-level">90%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 90%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">SQL / Data Modeling</span>
-                <span class="skill-level">85%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 85%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Feature Engineering</span>
-                <span class="skill-level">84%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 84%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Data Visualization</span>
-                <span class="skill-level">82%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 82%"></div>
-              </div>
-            </div>
+          <h3 class="category-title">Generative AI &amp; NLP</h3>
+          <div class="skill-chips">
+            <span class="skill-chip">Large Language Models (LLMs)</span>
+            <span class="skill-chip">RAG</span>
+            <span class="skill-chip">OpenAI API</span>
+            <span class="skill-chip">Groq API</span>
+            <span class="skill-chip">Vector DBs (pgvector)</span>
+            <span class="skill-chip">Hugging Face</span>
+            <span class="skill-chip">TextRank</span>
+            <span class="skill-chip">LSA</span>
+            <span class="skill-chip">Prompt Engineering</span>
           </div>
         </div>
 
-        <!-- Deployment skills connect AI experiments to usable products. -->
+        <!-- Data Science and Analytics stack -->
+        <div class="skill-category" data-reveal="fade-up" data-reveal-delay="150">
+          <h3 class="category-title">Data Science &amp; Analytics</h3>
+          <div class="skill-chips">
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">SQL</span>
+            <span class="skill-chip">pandas</span>
+            <span class="skill-chip">NumPy</span>
+            <span class="skill-chip">Power BI</span>
+            <span class="skill-chip">Matplotlib</span>
+            <span class="skill-chip">Seaborn</span>
+            <span class="skill-chip">Automated Data Pipelines</span>
+            <span class="skill-chip">EDA</span>
+          </div>
+        </div>
+
+        <!-- MLOps, Backend, and Deployment stack -->
         <div class="skill-category" data-reveal="fade-up" data-reveal-delay="200">
-          <h3 class="category-title">AI Deployment</h3>
-          <div class="skill-bar-group">
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">FastAPI / REST APIs</span>
-                <span class="skill-level">87%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 87%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Docker</span>
-                <span class="skill-level">86%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 86%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">MLOps Fundamentals</span>
-                <span class="skill-level">80%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 80%"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Cloud Deployment</span>
-                <span class="skill-level">78%</span>
-              </div>
-              <div class="progress-bar">
-                <div class="progress-fill" style="width: 78%"></div>
-              </div>
-            </div>
+          <h3 class="category-title">MLOps &amp; Infrastructure</h3>
+          <div class="skill-chips">
+            <span class="skill-chip">FastAPI</span>
+            <span class="skill-chip">Flask</span>
+            <span class="skill-chip">Docker</span>
+            <span class="skill-chip">RESTful APIs</span>
+            <span class="skill-chip">Streamlit</span>
+            <span class="skill-chip">Pytest</span>
+            <span class="skill-chip">Git</span>
+            <span class="skill-chip">GitHub Actions (CI/CD)</span>
+            <span class="skill-chip">PostgreSQL</span>
+            <span class="skill-chip">Vercel</span>
+            <span class="skill-chip">Railway</span>
+            <span class="skill-chip">Linux</span>
           </div>
         </div>
+      </div>
 
-        <!-- Tool badges help recruiters scan the stack quickly. -->
-        <div class="skill-category" data-reveal="fade-up" data-reveal-delay="300">
-          <h3 class="category-title">Tools & Platforms</h3>
-          <div class="skills-grid">
-            <div class="skill-badge" data-reveal="scale-in">
-              <i class="fab fa-python"></i>
-              <span>Python</span>
-            </div>
-            <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="50">
-              <i class="fas fa-brain"></i>
-              <span>TensorFlow</span>
-            </div>
-            <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="100">
-              <i class="fas fa-fire"></i>
-              <span>PyTorch</span>
-            </div>
-            <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="150">
-              <i class="fas fa-table"></i>
-              <span>Pandas</span>
-            </div>
-            <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="200">
-              <i class="fab fa-docker"></i>
-              <span>Docker</span>
-            </div>
-            <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="250">
-              <i class="fas fa-database"></i>
-              <span>SQL</span>
-            </div>
-            <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="300">
-              <i class="fab fa-github"></i>
-              <span>GitHub</span>
-            </div>
-            <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="350">
-              <i class="fas fa-chart-simple"></i>
-              <span>Power BI</span>
-            </div>
+      <!-- Tool badges for quick visual scanning -->
+      <div class="skill-category skill-platforms-card" data-reveal="fade-up" data-reveal-delay="250">
+        <h3 class="category-title">Core Tools &amp; Frameworks</h3>
+        <div class="skills-grid">
+          <div class="skill-badge" data-reveal="scale-in">
+            <i class="fab fa-python"></i>
+            <span>Python</span>
+          </div>
+          <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="50">
+            <i class="fas fa-fire"></i>
+            <span>PyTorch</span>
+          </div>
+          <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="100">
+            <i class="fas fa-brain"></i>
+            <span>TensorFlow</span>
+          </div>
+          <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="150">
+            <i class="fas fa-bolt"></i>
+            <span>FastAPI</span>
+          </div>
+          <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="200">
+            <i class="fab fa-docker"></i>
+            <span>Docker</span>
+          </div>
+          <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="250">
+            <i class="fas fa-database"></i>
+            <span>PostgreSQL / pgvector</span>
+          </div>
+          <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="300">
+            <i class="fab fa-react"></i>
+            <span>React / Vite</span>
+          </div>
+          <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="350">
+            <i class="fab fa-github"></i>
+            <span>GitHub Actions</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Experience & Education Section -->
+  <!-- Experience, Education & Leadership Section -->
   <section id="experience" class="experience section">
     <div class="container">
-      <h2 class="section-title" data-reveal="fade-right">Experience & Education</h2>
-      
+      <h2 class="section-title" data-reveal="fade-right">Experience &amp; Education</h2>
+
       <div class="timeline-wrapper">
-        <!-- Experience -->
+        <!-- Industry Experience -->
         <div class="timeline-column">
-          <h3 class="timeline-heading" data-reveal="fade-right">AI/ML Focus</h3>
+          <h3 class="timeline-heading" data-reveal="fade-right">Experience</h3>
           <div class="timeline">
             <div class="timeline-item" data-reveal="fade-up">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h4 class="timeline-title">AI/ML Engineer</h4>
-                <p class="timeline-company">Portfolio Projects</p>
-                <p class="timeline-date"><i class="fas fa-calendar"></i> Current Focus</p>
-                <p class="timeline-description">Building machine learning projects that move from cleaned datasets to trained models, evaluation reports, and deployable APIs.</p>
-              </div>
-            </div>
-            <div class="timeline-item" data-reveal="fade-up" data-reveal-delay="100">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content">
-                <h4 class="timeline-title">Data-Driven Application Developer</h4>
-                <p class="timeline-company">Applied Engineering</p>
-                <p class="timeline-date"><i class="fas fa-calendar"></i> Product Mindset</p>
-                <p class="timeline-description">Combining backend APIs, dashboards, and automation so predictions and insights can be used inside real workflows.</p>
-              </div>
-            </div>
-            <div class="timeline-item" data-reveal="fade-up" data-reveal-delay="200">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content">
-                <h4 class="timeline-title">Problem Solver</h4>
-                <p class="timeline-company">LeetCode and Open Source</p>
-                <p class="timeline-date"><i class="fas fa-calendar"></i> Continuous Practice</p>
-                <p class="timeline-description">Practicing algorithms, reading documentation, and improving code quality through consistent public work.</p>
+                <div class="timeline-header-row">
+                  <h4 class="timeline-title">Software Engineer Intern</h4>
+                  <a href="https://scrunchcreate.com" target="_blank" rel="noopener noreferrer" class="timeline-ext-link">
+                    <span>scrunchcreate.com</span>
+                    <i class="fas fa-up-right-from-square"></i>
+                  </a>
+                </div>
+                <p class="timeline-company">Scrunch and Create – E-Commerce Platform</p>
+                <p class="timeline-date"><i class="fas fa-calendar"></i> Jan 2024 – Mar 2025</p>
+                <ul class="timeline-bullets">
+                  <li>Architected and maintained a full-stack e-commerce platform using <strong>React, Vite, and Python</strong>, managing <strong>200+ catalog SKUs</strong> and supporting <strong>500+ customer orders</strong>.</li>
+                  <li>Built an automated Python image processing pipeline for batch asset optimization across <strong>1,000+ product images</strong>, cutting manual processing time by <strong>80%</strong>.</li>
+                  <li>Designed responsive React + Vite interfaces and backend API integrations, achieving <strong>sub-2s page load speeds</strong> and a <strong>4.5-star user satisfaction rating</strong>.</li>
+                  <li>Implemented a zero-overhead serverless data management architecture for inventory and order tracking with <strong>100% operational uptime</strong> and <strong>$0 infrastructure expenditure</strong>.</li>
+                  <li>Optimized application performance and CI/CD pipelines via <strong>GitHub Actions</strong>, accelerating deployment cycles by <strong>60%</strong>.</li>
+                </ul>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Education -->
+        <!-- Education & Leadership -->
         <div class="timeline-column">
-          <h3 class="timeline-heading" data-reveal="fade-left">Learning Path</h3>
+          <h3 class="timeline-heading" data-reveal="fade-left">Education &amp; Leadership</h3>
           <div class="timeline">
             <div class="timeline-item" data-reveal="fade-up">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h4 class="timeline-title">Machine Learning Foundations</h4>
-                <p class="timeline-company">Python, Statistics, Modeling</p>
-                <p class="timeline-date"><i class="fas fa-calendar"></i> Active Learning</p>
-                <p class="timeline-description">Studying supervised learning, classification, regression, feature engineering, and evaluation metrics.</p>
+                <h4 class="timeline-title">B.Tech in Data Science &amp; Artificial Intelligence</h4>
+                <p class="timeline-company">Indian Institute of Information Technology, Dharwad</p>
+                <p class="timeline-date"><i class="fas fa-calendar"></i> 2022 – 2026</p>
+                <p class="timeline-description">
+                  <strong>Relevant Coursework:</strong> Machine Learning, Deep Learning, NLP, Computer Vision, Linear Algebra, Probability &amp; Statistics, Data Structures &amp; Algorithms, DBMS, OS.
+                </p>
               </div>
             </div>
+
             <div class="timeline-item" data-reveal="fade-up" data-reveal-delay="100">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h4 class="timeline-title">Deep Learning and NLP</h4>
-                <p class="timeline-company">Neural Networks, Text AI</p>
-                <p class="timeline-date"><i class="fas fa-calendar"></i> Expanding Stack</p>
-                <p class="timeline-description">Exploring neural network concepts, embeddings, language models, and practical AI-assisted applications.</p>
-              </div>
-            </div>
-            <div class="timeline-item" data-reveal="fade-up" data-reveal-delay="200">
-              <div class="timeline-dot"></div>
-              <div class="timeline-content">
-                <h4 class="timeline-title">Production Engineering</h4>
-                <p class="timeline-company">APIs, Docker, Cloud</p>
-                <p class="timeline-date"><i class="fas fa-calendar"></i> Deployment Ready</p>
-                <p class="timeline-description">Learning to package models, expose predictions through APIs, and keep deployed AI systems understandable.</p>
+                <h4 class="timeline-title">Creative Team Lead</h4>
+                <p class="timeline-company">OSCode Club – IIIT Dharwad</p>
+                <p class="timeline-date"><i class="fas fa-calendar"></i> 2024 – 2025</p>
+                <p class="timeline-description">
+                  Directed a cross-functional team of <strong>10+ members</strong> in organizing campus-wide technical workshops and hackathons impacting <strong>500+ students</strong> across departments; oversaw end-to-end digital publicity campaigns and event operations.
+                </p>
               </div>
             </div>
           </div>
@@ -374,13 +373,17 @@
   <!-- Projects Section -->
   <section id="projects" class="projects section">
     <div class="container">
-      <h2 class="section-title" data-reveal="fade-right">Featured AI/ML Work</h2>
+      <h2 class="section-title" data-reveal="fade-right">Featured Projects</h2>
       <div class="projects-grid" id="projectsContainer">
-        <!-- JavaScript renders focused AI/ML cards so the section stays relevant on GitHub Pages. -->
-        <div class="loading-spinner">
-          <div class="spinner"></div>
-          <p>Loading AI/ML projects...</p>
-        </div>
+        <!-- JavaScript renders live projects with demo and source links; noscript preserves crawlable links. -->
+        <noscript>
+          <ul class="noscript-project-links">
+            <li><a href="https://disease-prediction-app.streamlit.app">Disease Prediction System — Live App</a></li>
+            <li><a href="https://ai-github-analyzer.vercel.app">AI GitHub Analyzer — Live App</a></li>
+            <li><a href="https://neural-read-dashboard.vercel.app">NeuralRead — Live App</a></li>
+            <li><a href="https://danishansari-dev.github.io/universal-video-speed-controller/">Universal Video Speed Controller — Live Site</a></li>
+          </ul>
+        </noscript>
       </div>
     </div>
   </section>
@@ -389,9 +392,14 @@
   <section id="contact" class="contact section">
     <div class="container">
       <h2 class="section-title" data-reveal="fade-right">Get In Touch</h2>
-      
+
       <div class="contact-wrapper">
         <div class="contact-info" data-reveal="fade-up">
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <a href="mailto:danishansari.dev@gmail.com">danishansari.dev@gmail.com</a>
+          </div>
           <div class="contact-card">
             <i class="fas fa-phone"></i>
             <h3>Phone</h3>
@@ -400,12 +408,7 @@
           <div class="contact-card">
             <i class="fas fa-map-marker-alt"></i>
             <h3>Location</h3>
-            <p>Noida, India</p>
-          </div>
-          <div class="contact-card">
-            <i class="fas fa-globe"></i>
-            <h3>Portfolio</h3>
-            <a href="https://danishansari.dev" target="_blank" rel="noopener noreferrer">danishansari.dev</a>
+            <p>Noida, UP, India</p>
           </div>
           <div class="contact-card">
             <i class="fas fa-link"></i>
@@ -420,15 +423,18 @@
               <a href="https://leetcode.com/u/danishansari-dev/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode profile">
                 <i class="fas fa-code"></i>
               </a>
+              <a href="https://danishansari.dev" target="_blank" rel="noopener noreferrer" aria-label="Portfolio website">
+                <i class="fas fa-globe"></i>
+              </a>
             </div>
           </div>
         </div>
 
         <div class="profile-panel" data-reveal="fade-up">
           <span class="panel-eyebrow">Quick Links</span>
-          <h3>Connect, review code, or explore AI work.</h3>
+          <h3>Open to AI / ML Engineering &amp; Data Science roles.</h3>
           <p>
-            Use these direct links to see current repositories, professional updates, coding practice, and deployed portfolio work.
+            Explore live project deployments, inspect source repositories, or reach out directly by email or phone.
           </p>
           <div class="profile-links">
             <a href="https://github.com/danishansari-dev" target="_blank" rel="noopener noreferrer">
@@ -445,13 +451,19 @@
             </a>
             <a href="https://danishansari.dev" target="_blank" rel="noopener noreferrer">
               <i class="fas fa-globe"></i>
-              <span>Portfolio</span>
+              <span>danishansari.dev</span>
             </a>
           </div>
-          <a href="tel:+917300969491" class="btn btn-primary btn-large">
-            <span>Call Danish</span>
-            <i class="fas fa-phone"></i>
-          </a>
+          <div class="panel-actions">
+            <a href="mailto:danishansari.dev@gmail.com" class="btn btn-primary btn-large">
+              <span>Email Danish</span>
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:+917300969491" class="btn btn-outline btn-large">
+              <span>Call</span>
+              <i class="fas fa-phone"></i>
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -460,9 +472,12 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 Danish Ansari. All rights reserved.</p>
+      <p>&copy; 2026 Mohammad Danish Ansari. All rights reserved.</p>
       <div class="footer-text">
-        <p>Building intelligent systems with clean code, useful data, and practical deployment.</p>
+        <p>
+          AI / Machine Learning Engineer &amp; Data Scientist · IIIT Dharwad ·
+          <a href="https://danishansari-dev.github.io/universal-video-speed-controller/" class="inline-text-link" target="_blank" rel="noopener noreferrer">Universal Video Speed Controller</a>
+        </p>
       </div>
     </div>
   </footer>
