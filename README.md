@@ -2,7 +2,7 @@
 
 Live portfolio: [https://danishansari-dev.github.io/](https://danishansari-dev.github.io/)
 
-Personal portfolio for **Mohammad Danish Ansari** (AI / Machine Learning Engineer & Data Scientist, B.Tech DS & AI at IIIT Dharwad), built with vanilla HTML, CSS, and JavaScript and supporting persisted **Light** and **Dark** color themes.
+Personal portfolio for **Mohammad Danish Ansari** (AI / Machine Learning Engineer & Data Scientist, B.Tech DS & AI graduate from IIIT Dharwad), built with vanilla HTML, CSS, and JavaScript and supporting persisted **Light** and **Dark** color themes.
 
 ## Featured Projects
 
