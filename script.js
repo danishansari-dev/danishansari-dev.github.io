@@ -1,6 +1,6 @@
 /**
- * AI/ML portfolio interactions.
- * The site stays dependency-free so it loads quickly on GitHub Pages.
+ * Portfolio interactions and project rendering for Mohammad Danish Ansari.
+ * Kept dependency-free so the static site loads fast on GitHub Pages.
  */
 
 const PROFILE = {
@@ -8,80 +8,108 @@ const PROFILE = {
   linkedin: 'https://linkedin.com/in/danishansari-dev',
   leetcode: 'https://leetcode.com/u/danishansari-dev/',
   portfolio: 'https://danishansari.dev',
+  email: 'danishansari.dev@gmail.com',
   phone: '+917300969491'
 };
 
 const roles = [
-  'AI/ML Engineer',
-  'Machine Learning Developer',
-  'Data Science Practitioner',
-  'Python Automation Builder',
-  'Model Deployment Learner'
+  'AI / Machine Learning Engineer',
+  'Data Scientist',
+  'Generative AI & RAG Builder',
+  'Full-Stack AI Developer',
+  'MLOps & Backend Engineer'
 ];
 
 const featuredProjects = [
   {
-    name: 'Predictive Analytics Pipeline',
-    description: 'End-to-end ML workflow concept for cleaning data, training baseline models, comparing metrics, and preparing predictions for dashboards or APIs.',
-    tags: ['Python', 'Pandas', 'Scikit-learn'],
-    link: PROFILE.github
+    name: 'Disease Prediction System',
+    subtitle: 'Multi-Model ML Health Diagnostic Platform',
+    period: '2026',
+    highlight: '~98% Model Compression',
+    highlights: [
+      'Classifies 41 disease categories from 132 binary symptom inputs across 6 body system domains.',
+      'Combines 5 ML models (Random Forest, XGBoost, Decision Tree, KNN, MLP) into a calibrated top-5 consensus engine.',
+      'Compressed artifacts by ~98% (KNN 35 MB to 0.68 MB) via joblib level-3 with Streamlit caching and pytest pipelines.'
+    ],
+    tags: ['Python', 'Scikit-learn', 'XGBoost', 'Streamlit', 'Pytest'],
+    liveUrl: 'https://disease-prediction-app.streamlit.app',
+    repoUrl: 'https://github.com/danishansari-dev/Disease-Prediction-Based-On-Symptoms'
   },
   {
-    name: 'NLP Assistant Prototype',
-    description: 'Text intelligence project direction for summarization, semantic search, document Q&A, and structured insights from unstructured content.',
-    tags: ['NLP', 'Embeddings', 'LLMs'],
-    link: PROFILE.github
+    name: 'AI GitHub Analyzer',
+    subtitle: 'Developer Analytics & LLM Tool',
+    period: '2025 – 2026',
+    highlight: 'Sub-3s Repo Audit',
+    highlights: [
+      'Cuts candidate repository audit time from 10+ mins to sub-3s using async PyGithub extraction and Groq LPU (LLaMA 3.3 70B).',
+      'Parses repo metadata and commit patterns to score job-fit across 5 tech roles and generate tailored resume bullets.',
+      'Responsive React + Tailwind CSS dashboard on Vercel backed by a rate-limited API service on Railway.'
+    ],
+    tags: ['Groq API', 'LLaMA 3.3 70B', 'Python', 'React', 'Tailwind CSS', 'Railway'],
+    liveUrl: 'https://ai-github-analyzer.vercel.app',
+    repoUrl: 'https://github.com/danishansari-dev/ai-github-analyzer'
   },
   {
-    name: 'Computer Vision Starter',
-    description: 'Image classification and object-detection learning track focused on dataset preparation, model evaluation, and practical inference demos.',
-    tags: ['Vision', 'Deep Learning', 'Inference'],
-    link: PROFILE.github
+    name: 'NeuralRead',
+    subtitle: 'Chrome Extension & Generative AI SaaS Platform',
+    period: '2025 – 2026',
+    highlight: 'Sub-150ms Vector Search',
+    highlights: [
+      'Hybrid retrieval engine pairing Extractive Summarization (TextRank/LSA) with OpenAI Embeddings + Supabase pgvector.',
+      'Dynamic React dashboard with a D3.js force-directed knowledge graph rendering semantic topic clusters in real time.',
+      'Manifest V3 Chrome extension using content scripts for DOM extraction and background service workers for API sync.'
+    ],
+    tags: ['OpenAI API', 'RAG', 'pgvector', 'TextRank/LSA', 'D3.js', 'Chrome MV3'],
+    liveUrl: 'https://neural-read-dashboard.vercel.app',
+    repoUrl: 'https://github.com/danishansari-dev/neural-read'
   },
   {
-    name: 'AI Portfolio Deployment',
-    description: 'Production-minded portfolio system with static performance, accessible links, GitHub Pages hosting, and a clear AI/ML career narrative.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
-    link: PROFILE.portfolio
+    name: 'Universal Video Speed Controller',
+    subtitle: 'Cross-Browser HTML5 Video Speed Extension (Chrome & Firefox)',
+    period: 'v0.3.1 · 2026',
+    highlight: 'Chrome & Firefox',
+    highlights: [
+      'Controls HTML5 video playback from 0.25x to 10.0x across YouTube, Netflix, Coursera, and web players with a floating widget and fullscreen HUD.',
+      'Supports customizable hotkeys, Hold X temporary boost, per-site/per-channel speed rules, site gating, and 100% local watch-time insights.',
+      'Built in vanilla JS with MutationObserver and obstacle-avoidance HUD placement (Chrome MV3 & Firefox MV2) backed by Jest tests.'
+    ],
+    tags: ['JavaScript', 'Chrome MV3', 'Firefox MV2', 'HTML5 Video', 'Jest'],
+    liveUrl: 'https://danishansari-dev.github.io/universal-video-speed-controller/',
+    liveLabel: 'Live Site',
+    repoUrl: 'https://github.com/danishansari-dev/universal-video-speed-controller',
+    extraLinks: [
+      {
+        label: 'Chrome Store',
+        url: 'https://chromewebstore.google.com/detail/universal-video-speed-con/gjinmpjidodkbcgooeldokolkgejcfcp',
+        icon: 'fab fa-chrome'
+      },
+      {
+        label: 'Firefox Add-on',
+        url: 'https://addons.mozilla.org/en-US/firefox/addon/universal-video-speed-ctrl/',
+        icon: 'fab fa-firefox-browser'
+      }
+    ]
   }
 ];
-
-const revealElements = document.querySelectorAll('[data-reveal]');
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-
-    const delay = entry.target.getAttribute('data-reveal-delay') || '0';
-    if (delay !== '0') {
-      entry.target.style.transitionDelay = `${delay}ms`;
-    }
-
-    entry.target.classList.add('revealed');
-    revealObserver.unobserve(entry.target);
-  });
-}, {
-  threshold: 0.15,
-  rootMargin: '0px 0px -50px 0px'
-});
-
-revealElements.forEach(el => revealObserver.observe(el));
 
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
 const navbar = document.querySelector('.navbar');
 let scrollTimeout;
 let roleIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
+let charIndex = roles[0].length;
+let isDeleting = true;
 
 if (navToggle && navLinks) {
   navToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+    const isExpanded = navLinks.classList.toggle('active');
+    navToggle.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
   });
 
   document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
       navLinks.classList.remove('active');
+      navToggle.setAttribute('aria-expanded', 'false');
     });
   });
 }
@@ -110,7 +138,7 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 /**
- * Rotates AI/ML role labels so the hero communicates range without extra copy.
+ * Rotates role titles in the hero subtitle to reflect ML, Data Science, and GenAI breadth.
  * @returns {void}
  */
 function typewriter() {
@@ -121,7 +149,7 @@ function typewriter() {
   charIndex = isDeleting ? charIndex - 1 : charIndex + 1;
   typewriterEl.textContent = currentRole.substring(0, charIndex);
 
-  let speed = isDeleting ? 40 : 80;
+  let speed = isDeleting ? 40 : 75;
 
   if (!isDeleting && charIndex === currentRole.length) {
     speed = 1800;
@@ -129,23 +157,26 @@ function typewriter() {
   } else if (isDeleting && charIndex === 0) {
     isDeleting = false;
     roleIndex = (roleIndex + 1) % roles.length;
-    speed = 450;
+    speed = 400;
   }
 
   setTimeout(typewriter, speed);
 }
 
 /**
- * Enables anchor navigation that feels like a single-page portfolio.
+ * Enables smooth single-page navigation for in-page anchor links.
  * @returns {void}
  */
 function setupSmoothScrolling() {
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
-      e.preventDefault();
-      const target = document.querySelector(this.getAttribute('href'));
+      const href = this.getAttribute('href');
+      if (!href || href === '#') return;
+
+      const target = document.querySelector(href);
       if (!target) return;
 
+      e.preventDefault();
       target.scrollIntoView({
         behavior: 'smooth',
         block: 'start'
@@ -155,7 +186,18 @@ function setupSmoothScrolling() {
 }
 
 /**
- * Renders AI/ML portfolio cards so the page has relevant work even before GitHub API data loads.
+ * Validates external project URLs so only safe HTTP(S) destinations are rendered.
+ * @param {string} url - Candidate external link URL.
+ * @returns {string} Validated URL or '#' if invalid.
+ */
+function safeUrl(url) {
+  if (typeof url !== 'string') return '#';
+  const trimmed = url.trim();
+  return /^https?:\/\//i.test(trimmed) ? trimmed : '#';
+}
+
+/**
+ * Renders featured portfolio projects from static resume metadata without API rate limits.
  * @returns {void}
  */
 function renderFeaturedProjects() {
@@ -167,18 +209,23 @@ function renderFeaturedProjects() {
   featuredProjects.forEach((project, index) => {
     projectsContainer.appendChild(createProjectCard(project, index));
   });
-
-  document.querySelectorAll('[data-reveal]').forEach(el => {
-    if (!el.classList.contains('revealed')) {
-      revealObserver.observe(el);
-    }
-  });
 }
 
 /**
- * Builds one project card from trusted local project metadata.
- * @param {{name: string, description: string, tags: string[], link: string}} project - Portfolio project data.
- * @param {number} index - Position used to stagger reveal animation.
+ * Builds one project card containing metrics, highlights, stack tags, and demo/repo links.
+ * @param {{
+ *   name: string,
+ *   subtitle: string,
+ *   period: string,
+ *   highlight: string,
+ *   highlights: string[],
+ *   tags: string[],
+ *   liveUrl: string,
+ *   liveLabel?: string,
+ *   repoUrl: string,
+ *   extraLinks?: Array<{label: string, url: string, icon: string}>
+ * }} project - Portfolio project data.
+ * @param {number} index - Position used to stagger scroll reveal animation.
  * @returns {HTMLDivElement} Project card element.
  */
 function createProjectCard(project, index) {
@@ -187,22 +234,45 @@ function createProjectCard(project, index) {
   card.setAttribute('data-reveal', 'fade-up');
   card.setAttribute('data-reveal-delay', (index * 75).toString());
 
+  const bulletItems = project.highlights
+    .map(item => `<li>${escapeHtml(item)}</li>`)
+    .join('');
+
   const tags = project.tags
     .map(tag => `<span>${escapeHtml(tag)}</span>`)
     .join('');
 
+  const liveHref = escapeHtml(safeUrl(project.liveUrl));
+  const liveLabel = escapeHtml(project.liveLabel || 'Live Demo');
+  const repoHref = escapeHtml(safeUrl(project.repoUrl));
+
+  const extraButtons = Array.isArray(project.extraLinks)
+    ? project.extraLinks
+        .map(item => `
+          <a href="${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">
+            <i class="${escapeHtml(item.icon)}"></i> ${escapeHtml(item.label)}
+          </a>
+        `)
+        .join('')
+    : '';
+
   card.innerHTML = `
-    <h3>${escapeHtml(project.name)}</h3>
-    <p>${escapeHtml(project.description)}</p>
     <div class="project-meta">
-      <span class="project-date">AI/ML Portfolio</span>
-      <span class="project-stars">Production Focus</span>
+      <span class="project-date">${escapeHtml(project.period)}</span>
+      <span class="project-stars">${escapeHtml(project.highlight)}</span>
     </div>
+    <h3>${escapeHtml(project.name)}</h3>
+    <p class="project-subtitle">${escapeHtml(project.subtitle)}</p>
+    <ul class="project-highlights">${bulletItems}</ul>
     <div class="tags">${tags}</div>
     <div class="project-links">
-      <a href="${project.link}" target="_blank" rel="noopener noreferrer">
-        <i class="fab fa-github"></i> View Profile
+      <a href="${liveHref}" class="project-link-primary" target="_blank" rel="noopener noreferrer">
+        <i class="fas fa-up-right-from-square"></i> ${liveLabel}
       </a>
+      <a href="${repoHref}" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      ${extraButtons}
     </div>
   `;
 
@@ -210,9 +280,9 @@ function createProjectCard(project, index) {
 }
 
 /**
- * Prevents project metadata from being interpreted as markup.
- * @param {string} unsafe - Text that may contain HTML-reserved characters.
- * @returns {string} Escaped text safe for insertion into card markup.
+ * Escapes HTML special characters before inserting project strings into card markup.
+ * @param {string} unsafe - Raw string that may contain HTML-reserved characters.
+ * @returns {string} Escaped string safe for HTML interpolation.
  */
 function escapeHtml(unsafe) {
   if (!unsafe) return '';
@@ -225,40 +295,80 @@ function escapeHtml(unsafe) {
     .replace(/'/g, '&#039;');
 }
 
+/**
+ * Applies the requested color theme across the document root and updates switcher button states.
+ * @param {'light' | 'dark'} theme - Target color scheme name.
+ * @param {boolean} persist - Whether to store the explicit user preference in localStorage.
+ * @returns {void}
+ */
+function applyTheme(theme, persist) {
+  const normalized = theme === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', normalized);
+
+  const themeColorMeta = document.getElementById('themeColorMeta');
+  if (themeColorMeta) {
+    themeColorMeta.setAttribute('content', normalized === 'dark' ? '#0b1120' : '#ffffff');
+  }
+
+  document.querySelectorAll('[data-theme-option]').forEach(button => {
+    const isActive = button.getAttribute('data-theme-option') === normalized;
+    button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    button.classList.toggle('is-active', isActive);
+  });
+
+  if (persist) {
+    try {
+      localStorage.setItem('theme', normalized);
+    } catch (e) {
+      // Ignore storage errors in restricted browsing contexts.
+    }
+  }
+}
+
+/**
+ * Wires light/dark theme buttons and keeps system theme in sync when no manual preference is saved.
+ * @returns {void}
+ */
+function setupThemeToggle() {
+  const initialTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  applyTheme(initialTheme, false);
+
+  document.querySelectorAll('[data-theme-option]').forEach(button => {
+    button.addEventListener('click', () => {
+      const selected = button.getAttribute('data-theme-option') === 'dark' ? 'dark' : 'light';
+      applyTheme(selected, true);
+    });
+  });
+
+  if (window.matchMedia) {
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    const handleSystemChange = (event) => {
+      try {
+        if (localStorage.getItem('theme')) return;
+      } catch (e) {
+        // Proceed with system theme change if storage cannot be read.
+      }
+      applyTheme(event.matches ? 'dark' : 'light', false);
+    };
+
+    if (typeof mediaQuery.addEventListener === 'function') {
+      mediaQuery.addEventListener('change', handleSystemChange);
+    } else if (typeof mediaQuery.addListener === 'function') {
+      mediaQuery.addListener(handleSystemChange);
+    }
+  }
+}
+
 const scrollToTopBtn = document.createElement('button');
 scrollToTopBtn.innerHTML = '<i class="fas fa-chevron-up"></i>';
 scrollToTopBtn.className = 'scroll-to-top';
 scrollToTopBtn.setAttribute('aria-label', 'Scroll to top');
-scrollToTopBtn.style.cssText = `
-  position: fixed;
-  bottom: 2rem;
-  right: 2rem;
-  width: 50px;
-  height: 50px;
-  background: linear-gradient(135deg, #7c3aed, #a78bfa);
-  border: none;
-  border-radius: 50%;
-  color: #ffffff;
-  font-size: 1.2rem;
-  cursor: pointer;
-  z-index: 50;
-  opacity: 0;
-  visibility: hidden;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(122, 60, 237, 0.2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 600;
-`;
 
 document.body.appendChild(scrollToTopBtn);
 
 window.addEventListener('scroll', () => {
-  const shouldShow = window.scrollY > 500;
-  scrollToTopBtn.style.opacity = shouldShow ? '1' : '0';
-  scrollToTopBtn.style.visibility = shouldShow ? 'visible' : 'hidden';
-});
+  scrollToTopBtn.classList.toggle('is-visible', window.scrollY > 500);
+}, { passive: true });
 
 scrollToTopBtn.addEventListener('click', () => {
   window.scrollTo({
@@ -267,20 +377,10 @@ scrollToTopBtn.addEventListener('click', () => {
   });
 });
 
-window.addEventListener('load', () => {
-  const loadingScreen = document.getElementById('loading');
-  if (!loadingScreen) return;
-
-  setTimeout(() => {
-    loadingScreen.style.display = 'none';
-  }, 2200);
-});
-
 document.addEventListener('DOMContentLoaded', () => {
-  typewriter();
+  setupThemeToggle();
+  // Keep initial role readable on first paint before starting the typewriter cycle.
+  setTimeout(typewriter, 1800);
   setupSmoothScrolling();
   renderFeaturedProjects();
 });
-
-console.log('Welcome to Danish Ansari AI/ML Portfolio.');
-console.log('Built with vanilla HTML, CSS, and JavaScript for GitHub Pages.');
