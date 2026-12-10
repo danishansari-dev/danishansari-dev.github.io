@@ -23,15 +23,15 @@ const roles = [
 const featuredProjects = [
   {
     name: 'Raj Shamani Neural TTS Studio',
-    subtitle: 'Multilingual LoRA Voice Cloning & Long-Form Narration Studio',
+    subtitle: 'Multilingual Voice Cloning (VoxCPM2 + LoRA)',
     period: '2026',
     highlight: '+20.4% Speaker Sim',
     highlights: [
-      'Fine-tuned openbmb/VoxCPM2 (2B) with LoRA (r=32, bf16) for English, Hindi & Hinglish, boosting ECAPA-TDNN cosine similarity from 0.5874 to 0.7070.',
-      'Curated 884 verified 48 kHz clips (3.85 hrs, 35.48 dB SNR) via Silero VAD, speaker diarization & faster-whisper large-v3, fitting LoRA into 11.86 GB T4 VRAM.',
-      'Built FastAPI + React/TypeScript/Tailwind Studio with -16.0 LUFS mastering, WAV/MP3 export, remote Kaggle/Colab GPU worker, and Docker packaging.'
+      'Fine-tuned VoxCPM2 with LoRA (r = 32, bf16) for English, Hindi & Hinglish narration, boosting mean ECAPA-TDNN speaker similarity by +20.4% (0.5874 -> 0.7070) across 14 evaluation prompts.',
+      'Built an automated audio curation pipeline (Silero VAD, ECAPA-TDNN verification, faster-whisper large-v3) isolating 884 verified clips (3.85 hrs, 35.48 dB SNR) with zero-leakage splits and 15 GB T4 OOM guardrails.',
+      'Developed a FastAPI + React/TypeScript/Tailwind CSS Studio featuring -16 LUFS long-form synthesis, remote GPU worker bridging, Docker deployment, and 23 pytest checks.'
     ],
-    tags: ['PyTorch', 'VoxCPM2', 'LoRA', 'faster-whisper', 'FastAPI', 'React', 'Docker'],
+    tags: ['PyTorch', 'VoxCPM2', 'LoRA / PEFT', 'faster-whisper', 'FastAPI', 'TypeScript', 'Docker'],
     repoUrl: 'https://github.com/danishansari-dev/tts-raj-shamani'
   },
   {
@@ -40,13 +40,26 @@ const featuredProjects = [
     period: '2026',
     highlight: '~98% Model Compression',
     highlights: [
-      'Classifies 41 disease categories from 132 binary symptom inputs across 6 body system domains.',
-      'Combines 5 ML models (Random Forest, XGBoost, Decision Tree, KNN, MLP) into a calibrated top-5 consensus engine.',
-      'Compressed artifacts by ~98% (KNN 35 MB to 0.68 MB) via joblib level-3 with Streamlit caching and pytest pipelines.'
+      'Classifies 41 disease categories from 132 binary symptom inputs categorized into 6 body system domains.',
+      'Trained and benchmarked 5 ML algorithms (Random Forest, XGBoost, Decision Tree, KNN, MLP) into a consensus view engine generating calibrated top-5 differential diagnosis probabilities.',
+      'Reduced model artifacts by ~98% (KNN 35 MB to 0.68 MB) via joblib level-3 compression with sub-second Streamlit caching and pytest pipelines.'
     ],
     tags: ['Python', 'Scikit-learn', 'XGBoost', 'Streamlit', 'Pytest'],
     liveUrl: 'https://disease-prediction-app.streamlit.app',
     repoUrl: 'https://github.com/danishansari-dev/Disease-Prediction-Based-On-Symptoms'
+  },
+  {
+    name: 'Multi-Agent Healthcare RAG Assistant',
+    subtitle: 'Agentic Retrieval & Medical Imaging',
+    period: '2025 – 2026',
+    highlight: 'LangGraph + Qdrant',
+    highlights: [
+      'Engineered a multi-agent medical assistant with LangGraph and FastAPI, integrating confidence-based agent handoff between RAG, real-time web search, and LangChain input/output guardrails.',
+      'Built an agentic hybrid RAG pipeline using Docling PDF parsing, Qdrant hybrid search (BM25 + dense embeddings), and Hugging Face cross-encoder reranking with source document and image citations.',
+      'Integrated PyTorch medical imaging models (Chest X-ray classification, skin lesion segmentation), Gemini LLM/Vision, human-in-the-loop verification, and containerized Docker deployment.'
+    ],
+    tags: ['LangGraph', 'LangChain', 'FastAPI', 'Qdrant', 'Docling', 'PyTorch', 'Docker'],
+    repoUrl: 'https://github.com/danishansari-dev/healthcare-multi-agent-ai'
   },
   {
     name: 'AI GitHub Analyzer',
