@@ -22,6 +22,19 @@ const roles = [
 
 const featuredProjects = [
   {
+    name: 'Raj Shamani Neural TTS Studio',
+    subtitle: 'Multilingual LoRA Voice Cloning & Long-Form Narration Studio',
+    period: '2026',
+    highlight: '+20.4% Speaker Sim',
+    highlights: [
+      'Fine-tuned openbmb/VoxCPM2 (2B) with LoRA (r=32, bf16) for English, Hindi & Hinglish, boosting ECAPA-TDNN cosine similarity from 0.5874 to 0.7070.',
+      'Curated 884 verified 48 kHz clips (3.85 hrs, 35.48 dB SNR) via Silero VAD, speaker diarization & faster-whisper large-v3, fitting LoRA into 11.86 GB T4 VRAM.',
+      'Built FastAPI + React/TypeScript/Tailwind Studio with -16.0 LUFS mastering, WAV/MP3 export, remote Kaggle/Colab GPU worker, and Docker packaging.'
+    ],
+    tags: ['PyTorch', 'VoxCPM2', 'LoRA', 'faster-whisper', 'FastAPI', 'React', 'Docker'],
+    repoUrl: 'https://github.com/danishansari-dev/tts-raj-shamani'
+  },
+  {
     name: 'Disease Prediction System',
     subtitle: 'Multi-Model ML Health Diagnostic Platform',
     period: '2026',
@@ -242,9 +255,16 @@ function createProjectCard(project, index) {
     .map(tag => `<span>${escapeHtml(tag)}</span>`)
     .join('');
 
-  const liveHref = escapeHtml(safeUrl(project.liveUrl));
+  const liveHref = project.liveUrl ? escapeHtml(safeUrl(project.liveUrl)) : '';
   const liveLabel = escapeHtml(project.liveLabel || 'Live Demo');
   const repoHref = escapeHtml(safeUrl(project.repoUrl));
+
+  const liveButton = liveHref && liveHref !== '#'
+    ? `<a href="${liveHref}" class="project-link-primary" target="_blank" rel="noopener noreferrer">
+        <i class="fas fa-up-right-from-square"></i> ${liveLabel}
+      </a>`
+    : '';
+  const repoClass = liveButton ? '' : ' class="project-link-primary"';
 
   const extraButtons = Array.isArray(project.extraLinks)
     ? project.extraLinks
@@ -266,10 +286,8 @@ function createProjectCard(project, index) {
     <ul class="project-highlights">${bulletItems}</ul>
     <div class="tags">${tags}</div>
     <div class="project-links">
-      <a href="${liveHref}" class="project-link-primary" target="_blank" rel="noopener noreferrer">
-        <i class="fas fa-up-right-from-square"></i> ${liveLabel}
-      </a>
-      <a href="${repoHref}" target="_blank" rel="noopener noreferrer">
+      ${liveButton}
+      <a href="${repoHref}"${repoClass} target="_blank" rel="noopener noreferrer">
         <i class="fab fa-github"></i> GitHub
       </a>
       ${extraButtons}
