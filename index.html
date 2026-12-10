@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mohammad Danish Ansari — AI / ML Engineer &amp; Data Scientist</title>
-  <meta name="description" content="Portfolio of Mohammad Danish Ansari — AI / Machine Learning Engineer, Data Scientist, and B.Tech DS &amp; AI graduate from IIIT Dharwad. Featuring ML diagnostics, Groq LLM developer analytics, RAG vector search, and full-stack software engineering.">
+  <meta name="description" content="Portfolio of Mohammad Danish Ansari — AI / Machine Learning Engineer, Data Scientist, and B.Tech DS &amp; AI graduate from IIIT Dharwad. Featuring Neural TTS voice cloning, multi-agent healthcare RAG, ML diagnostics, and full-stack software engineering.">
   <meta name="author" content="Mohammad Danish Ansari">
   <meta name="theme-color" content="#ffffff" id="themeColorMeta">
   <link rel="canonical" href="https://danishansari-dev.github.io/">
@@ -28,12 +28,12 @@
 
   <!-- Open Graph metadata for social and search previews -->
   <meta property="og:title" content="Mohammad Danish Ansari — AI / ML Engineer &amp; Data Scientist">
-  <meta property="og:description" content="B.Tech in Data Science &amp; AI graduate from IIIT Dharwad. Building end-to-end ML models, RAG &amp; LLM systems, and production web applications.">
+  <meta property="og:description" content="B.Tech in Data Science &amp; AI graduate from IIIT Dharwad. Building end-to-end ML models, agentic RAG &amp; LLM systems, and production web applications.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://danishansari-dev.github.io/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Mohammad Danish Ansari — AI / ML Engineer &amp; Data Scientist">
-  <meta name="twitter:description" content="AI / Machine Learning Engineer &amp; Data Scientist building ML diagnostics, LLM tools, and RAG systems.">
+  <meta name="twitter:description" content="AI / Machine Learning Engineer &amp; Data Scientist building Neural TTS, multi-agent RAG systems, and ML diagnostics.">
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'; this.onload=null;">
@@ -63,7 +63,7 @@
     "telephone": "+917300969491",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Gurgaon",
+      "addressLocality": "Gurugram",
       "addressRegion": "Haryana",
       "addressCountry": "IN"
     },
@@ -76,7 +76,11 @@
       "Deep Learning",
       "Artificial Intelligence",
       "Large Language Models",
-      "Retrieval-Augmented Generation",
+      "Agentic RAG",
+      "LangGraph",
+      "LangChain",
+      "Qdrant",
+      "LoRA / PEFT",
       "Natural Language Processing",
       "Computer Vision",
       "Data Science",
@@ -84,6 +88,8 @@
       "Python",
       "PyTorch",
       "FastAPI",
+      "Docker",
+      "TypeScript",
       "React"
     ],
     "sameAs": [
@@ -153,7 +159,7 @@
         <span class="cursor">|</span>
       </h2>
       <p class="hero-description">
-        AI / Machine Learning Engineer and Data Scientist based in Gurgaon, Haryana, India. I build end-to-end ML diagnostic engines, hybrid RAG &amp; LLM systems, and fast full-stack applications that perform in production.
+        AI / Machine Learning Engineer and Data Scientist based in Gurugram, Haryana, India. I build end-to-end ML diagnostic engines, agentic RAG &amp; voice AI systems, and fast full-stack applications that perform in production.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">
@@ -179,10 +185,10 @@
             I am a graduate in Data Science and Artificial Intelligence from the <strong>Indian Institute of Information Technology, Dharwad</strong>, where I completed my B.Tech (2022–2026), with a strong focus on Machine Learning, Deep Learning, Natural Language Processing (NLP), Computer Vision, and scalable backend engineering.
           </p>
           <p>
-            During my 15-month internship as a <strong>Software Engineer Intern at Scrunch and Create</strong>, I architected a full-stack React, Vite, and Python e-commerce platform serving 200+ SKUs and 500+ orders, automated image optimization pipelines, and accelerated CI/CD deployments by 60%.
+            During my 15-month internship as a <strong>Software Engineer Intern at Scrunch and Create</strong>, I built the initial React, Vite, and Python storefront, migrated and operated the production platform on Shopify serving 200+ SKUs and 500+ orders, and automated batch image optimization across 1,000+ product assets.
           </p>
           <p>
-            Beyond industry work, I ship production AI products and browser tools—including a 41-disease multi-model diagnostic platform, Groq LPU repository analytics, a Manifest V3 Chrome extension powered by OpenAI embeddings and Supabase <code>pgvector</code>, and the <a href="https://danishansari-dev.github.io/universal-video-speed-controller/" class="inline-text-link" target="_blank" rel="noopener noreferrer">Universal Video Speed Controller</a> extension for Chrome &amp; Firefox—and led a 10+ member creative team at OSCode Club, IIIT Dharwad.
+            Beyond industry work, I build end-to-end AI systems—including a LoRA-tuned multilingual Neural TTS Studio, a 41-disease multi-model diagnostic platform, a LangGraph multi-agent healthcare RAG assistant with medical imaging, and live developer/browser tools like <a href="https://danishansari-dev.github.io/universal-video-speed-controller/" class="inline-text-link" target="_blank" rel="noopener noreferrer">Universal Video Speed Controller</a>—and led a 10+ member creative team at OSCode Club, IIIT Dharwad.
           </p>
           <div class="about-stats">
             <div class="stat-item" data-reveal="scale-in">
@@ -231,29 +237,27 @@
           <h3 class="category-title">Machine Learning &amp; Deep Learning</h3>
           <div class="skill-chips">
             <span class="skill-chip">PyTorch</span>
-            <span class="skill-chip">TensorFlow</span>
             <span class="skill-chip">scikit-learn</span>
-            <span class="skill-chip">XGBoost</span>
             <span class="skill-chip">CNNs</span>
             <span class="skill-chip">Computer Vision</span>
+            <span class="skill-chip">LoRA / PEFT</span>
             <span class="skill-chip">Feature Engineering</span>
             <span class="skill-chip">Model Optimization &amp; Compression</span>
           </div>
         </div>
 
-        <!-- Generative AI and Retrieval stack -->
+        <!-- Generative AI, RAG and NLP stack -->
         <div class="skill-category" data-reveal="fade-up" data-reveal-delay="100">
-          <h3 class="category-title">Generative AI &amp; NLP</h3>
+          <h3 class="category-title">Generative AI, RAG &amp; NLP</h3>
           <div class="skill-chips">
             <span class="skill-chip">Large Language Models (LLMs)</span>
-            <span class="skill-chip">RAG</span>
-            <span class="skill-chip">OpenAI API</span>
-            <span class="skill-chip">Groq API</span>
-            <span class="skill-chip">Vector DBs (pgvector)</span>
+            <span class="skill-chip">Agentic RAG</span>
+            <span class="skill-chip">LangGraph</span>
+            <span class="skill-chip">LangChain</span>
+            <span class="skill-chip">Qdrant</span>
             <span class="skill-chip">Hugging Face</span>
-            <span class="skill-chip">TextRank</span>
-            <span class="skill-chip">LSA</span>
-            <span class="skill-chip">Prompt Engineering</span>
+            <span class="skill-chip">BM25 + Cross-Encoder Reranking</span>
+            <span class="skill-chip">Whisper</span>
           </div>
         </div>
 
@@ -265,7 +269,6 @@
             <span class="skill-chip">SQL</span>
             <span class="skill-chip">pandas</span>
             <span class="skill-chip">NumPy</span>
-            <span class="skill-chip">Power BI</span>
             <span class="skill-chip">Matplotlib</span>
             <span class="skill-chip">Seaborn</span>
             <span class="skill-chip">Automated Data Pipelines</span>
@@ -278,16 +281,15 @@
           <h3 class="category-title">MLOps &amp; Infrastructure</h3>
           <div class="skill-chips">
             <span class="skill-chip">FastAPI</span>
-            <span class="skill-chip">Flask</span>
             <span class="skill-chip">Docker</span>
             <span class="skill-chip">RESTful APIs</span>
             <span class="skill-chip">Streamlit</span>
             <span class="skill-chip">Pytest</span>
+            <span class="skill-chip">Docling</span>
+            <span class="skill-chip">TypeScript</span>
+            <span class="skill-chip">Vercel</span>
             <span class="skill-chip">Git</span>
             <span class="skill-chip">GitHub Actions (CI/CD)</span>
-            <span class="skill-chip">PostgreSQL</span>
-            <span class="skill-chip">Vercel</span>
-            <span class="skill-chip">Railway</span>
             <span class="skill-chip">Linux</span>
           </div>
         </div>
@@ -306,8 +308,8 @@
             <span>PyTorch</span>
           </div>
           <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="100">
-            <i class="fas fa-brain"></i>
-            <span>TensorFlow</span>
+            <i class="fas fa-diagram-project"></i>
+            <span>LangGraph / LangChain</span>
           </div>
           <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="150">
             <i class="fas fa-bolt"></i>
@@ -319,11 +321,11 @@
           </div>
           <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="250">
             <i class="fas fa-database"></i>
-            <span>PostgreSQL / pgvector</span>
+            <span>Qdrant</span>
           </div>
           <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="300">
             <i class="fab fa-react"></i>
-            <span>React / Vite</span>
+            <span>React / TypeScript</span>
           </div>
           <div class="skill-badge" data-reveal="scale-in" data-reveal-delay="350">
             <i class="fab fa-github"></i>
@@ -357,11 +359,10 @@
                 <p class="timeline-company">Scrunch and Create – E-Commerce Platform</p>
                 <p class="timeline-date"><i class="fas fa-calendar"></i> Jan 2024 – Mar 2025</p>
                 <ul class="timeline-bullets">
-                  <li>Architected and maintained a full-stack e-commerce platform using <strong>React, Vite, and Python</strong>, managing <strong>200+ catalog SKUs</strong> and supporting <strong>500+ customer orders</strong>.</li>
-                  <li>Built an automated Python image processing pipeline for batch asset optimization across <strong>1,000+ product images</strong>, cutting manual processing time by <strong>80%</strong>.</li>
-                  <li>Designed responsive React + Vite interfaces and backend API integrations, achieving <strong>sub-2s page load speeds</strong> and a <strong>4.5-star user satisfaction rating</strong>.</li>
-                  <li>Implemented a zero-overhead serverless data management architecture for inventory and order tracking with <strong>100% operational uptime</strong> and <strong>$0 infrastructure expenditure</strong>.</li>
-                  <li>Optimized application performance and CI/CD pipelines via <strong>GitHub Actions</strong>, accelerating deployment cycles by <strong>60%</strong>.</li>
+                  <li>Developed the initial storefront with <strong>React, Vite, and Python</strong>, then migrated and operated the production e-commerce platform on <strong>Shopify</strong>, managing <strong>200+ catalog SKUs</strong> and supporting <strong>500+ customer orders</strong>.</li>
+                  <li>Built an automated <strong>Python</strong> image processing pipeline for batch asset optimization across <strong>1,000+ product images</strong>, cutting manual processing time by <strong>80%</strong>.</li>
+                  <li>Customized responsive storefront interfaces and backend integrations, achieving <strong>sub-2s page load speeds</strong> and streamlined mobile checkout.</li>
+                  <li>Automated Shopify inventory synchronization and order tracking workflows, eliminating custom database hosting costs and manual catalog updates.</li>
                 </ul>
               </div>
             </div>
@@ -411,6 +412,7 @@
           <ul class="noscript-project-links">
             <li><a href="https://github.com/danishansari-dev/tts-raj-shamani">Raj Shamani Neural TTS Studio — GitHub Repo</a></li>
             <li><a href="https://disease-prediction-app.streamlit.app">Disease Prediction System — Live App</a></li>
+            <li><a href="https://github.com/danishansari-dev/healthcare-multi-agent-ai">Multi-Agent Healthcare RAG Assistant — GitHub Repo</a></li>
             <li><a href="https://ai-github-analyzer.vercel.app">AI GitHub Analyzer — Live App</a></li>
             <li><a href="https://neural-read-dashboard.vercel.app">NeuralRead — Live App</a></li>
             <li><a href="https://danishansari-dev.github.io/universal-video-speed-controller/">Universal Video Speed Controller — Live Site</a></li>
@@ -440,7 +442,7 @@
           <div class="contact-card">
             <i class="fas fa-map-marker-alt"></i>
             <h3>Location</h3>
-            <p>Gurgaon, Haryana, India</p>
+            <p>Gurugram, Haryana, India</p>
           </div>
           <div class="contact-card">
             <i class="fas fa-link"></i>
